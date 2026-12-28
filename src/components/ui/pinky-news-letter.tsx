@@ -1,5 +1,6 @@
 import { useState, type FormEvent } from "react"
 import { Warp } from "@paper-design/shaders-react"
+import climzoLogo from "../../assets/climzo-logo.jpg"
 
 export default function NewsLetter() {
   const whatsappNumber = "919895889900";
@@ -66,6 +67,16 @@ export default function NewsLetter() {
 
       <div className="relative z-10 min-h-screen flex items-center justify-center px-8">
         <div className="max-w-2xl w-full text-center space-y-8">
+          <div className="flex justify-center">
+            <div className="inline-flex items-center justify-center bg-white/95 backdrop-blur-md rounded-2xl px-6 py-3 shadow-xl border border-white/40">
+              <img
+                src={climzoLogo}
+                alt="Climzo Climate Solutions"
+                className="h-14 md:h-16 w-auto object-contain"
+              />
+            </div>
+          </div>
+
           <h1 className="text-white text-6xl md:text-7xl font-sans font-light italic">Coming Soon</h1>
 
           {/* Email input with submit button */}
